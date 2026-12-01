@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Storm",
+  "description": "An offline-ready arcade bubble shooter PWA with rising water, special power bubbles, 30+ levels, boss battles, and daily puzzles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
